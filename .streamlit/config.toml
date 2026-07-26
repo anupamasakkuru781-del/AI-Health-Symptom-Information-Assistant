@@ -1,0 +1,47 @@
+# ---------------------------------------------
+# Streamlit Configuration
+# AI Health Symptom Information Assistant
+# ---------------------------------------------
+
+[theme]
+
+# Primary button color
+primaryColor = "#1976D2"
+
+# Main page background
+backgroundColor = "#F4F8FB"
+
+# Sidebar background
+secondaryBackgroundColor = "#E3F2FD"
+
+# Text color
+textColor = "#1F2937"
+
+# Font
+font = "sans serif"
+
+# ---------------------------------------------
+# Server Configuration
+# ---------------------------------------------
+
+[server]
+
+headless = true
+
+enableCORS = false
+
+enableXsrfProtection = true
+
+maxUploadSize = 200
+
+# ---------------------------------------------
+# Browser Configuration
+# ---------------------------------------------
+
+[browser]
+
+gatherUsageStats = false
+
+serverAddress = "localhost"
+
+serverPort = 8501

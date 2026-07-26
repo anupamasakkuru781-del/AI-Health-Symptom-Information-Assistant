@@ -1,0 +1,260 @@
+AI Health Symptom Information Assistant
+Test Results
+
+
+Test 1
+Input : I have fever and headache.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have fever and headache.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 2
+Input : I have chest pain.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have chest pain.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 3
+Input : I have sore throat and cough.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have sore throat and cough.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 4
+Input : I feel dizzy.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I feel dizzy.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 5
+Input : I have stomach pain after eating.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have stomach pain after eating.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 6
+Input : I have high fever for three days.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have high fever for three days.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 7
+Input : I have difficulty breathing.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have difficulty breathing.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 8
+Input : I have skin rash.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have skin rash.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 9
+Input : I have vomiting and diarrhea.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have vomiting and diarrhea.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+Test 10
+Input : I have severe back pain.
+Status : PASSED
+Response:
+
+🩺 AI Health Symptom Information Assistant
+
+Symptoms Entered:
+I have severe back pain.
+
+Possible Causes:
+• This is a mock response for testing.
+
+Recommendation:
+• Drink enough water.
+• Take proper rest.
+• If symptoms continue, consult a healthcare professional.
+
+⚠ Medical Disclaimer
+
+This application provides educational information only.
+
+It does not diagnose diseases.
+
+
+======================================================================
+SUMMARY
+======================================================================
+Passed : 10
+Failed : 0
+Total  : 10

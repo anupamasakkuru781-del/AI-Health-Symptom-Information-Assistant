@@ -1,0 +1,47 @@
+User:
+What is fever?
+
+Assistant:
+A fever is a temporary increase in body temperature above 38°C. 
+
+Based on the provided document, here are the key details regarding fever:
+
+* **Common Causes:** Viral infections, bacterial infections, influenza, and COVID-19.
+* **Symptoms:** Chills, sweating, headache, and weakness.
+* **Home Care:** Drink fluids, rest, and consult a doctor if the fever persists.
+
+━━━━━━━━━━━━━━━━━━
+
+📊 Similarity Score : 58.94%
+
+
+━━━━━━━━━━━━━━━━━━
+📚 Sources
+
+• Chunk 0
+• Chunk 1
+• Chunk 2
+
+User:
+What are the common causes of fever?
+
+Assistant:
+According to the uploaded document, the common causes of fever include:
+
+* Viral infections
+* Bacterial infections
+* Influenza
+* COVID-19
+
+━━━━━━━━━━━━━━━━━━
+
+📊 Similarity Score : 59.26%
+
+
+━━━━━━━━━━━━━━━━━━
+📚 Sources
+
+• Chunk 0
+• Chunk 1
+• Chunk 2
+

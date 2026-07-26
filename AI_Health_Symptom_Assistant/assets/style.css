@@ -1,0 +1,1425 @@
+/* ==========================================================
+   AI Health Symptom Information Assistant
+   Professional Medical Dashboard Theme
+   Part 1 : Global Layout, Sidebar & Typography
+========================================================== */
+
+/* ---------------- Google Font ---------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ---------------- Global ---------------- */
+
+*{
+    font-family:'Poppins',sans-serif;
+    box-sizing:border-box;
+}
+
+/* ---------------- Main Background ---------------- */
+
+.stApp{
+
+    background:#f5f9fd;
+
+    color:#2d3748;
+}
+
+/* ---------------- Main Container ---------------- */
+
+.main .block-container{
+
+    max-width:1180px;
+
+    padding-top:2rem;
+
+    padding-bottom:2rem;
+
+    padding-left:2.5rem;
+
+    padding-right:2.5rem;
+}
+
+/* ---------------- Hide Streamlit Branding ---------------- */
+
+#MainMenu{
+
+    visibility:hidden;
+}
+
+footer{
+
+    visibility:hidden;
+}
+
+header{
+
+    background:transparent;
+}
+
+/* ---------------- Sidebar ---------------- */
+
+section[data-testid="stSidebar"]{
+
+    background:linear-gradient(
+        180deg,
+        #edf6ff 0%,
+        #dbeeff 100%
+    );
+
+    border-right:1px solid #d6e7f6;
+
+    box-shadow:
+    5px 0 15px rgba(0,0,0,.04);
+}
+
+/* Sidebar Text */
+
+section[data-testid="stSidebar"] *{
+
+    color:#003366;
+}
+
+/* Sidebar Logo */
+
+section[data-testid="stSidebar"] img{
+
+    display:block;
+
+    margin:auto;
+
+    transition:.35s;
+}
+
+section[data-testid="stSidebar"] img:hover{
+
+    transform:scale(1.05);
+}
+
+/* Sidebar Navigation */
+
+section[data-testid="stSidebar"] button{
+
+    width:100%;
+
+    border-radius:12px;
+
+    margin-bottom:8px;
+
+    transition:.3s;
+
+    font-weight:500;
+}
+
+section[data-testid="stSidebar"] button:hover{
+
+    background:#d3e9ff;
+
+    color:#0056b3;
+}
+
+/* Sidebar Divider */
+
+section[data-testid="stSidebar"] hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#cddff0;
+
+    margin:18px 0;
+}
+
+/* ---------------- Banner ---------------- */
+
+img{
+
+    border-radius:20px;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+}
+
+img:hover{
+
+    transform:scale(1.01);
+}
+
+/* ---------------- Headings ---------------- */
+
+h1{
+
+    color:#0056b3 !important;
+
+    font-size:42px !important;
+
+    font-weight:700 !important;
+
+    margin-bottom:8px;
+
+    letter-spacing:.5px;
+}
+
+h2{
+
+    color:#004080 !important;
+
+    font-size:32px !important;
+
+    font-weight:700 !important;
+
+    margin-top:20px;
+}
+
+h3{
+
+    color:#0056b3 !important;
+
+    font-size:24px !important;
+
+    font-weight:600 !important;
+}
+
+h4{
+
+    color:#004080 !important;
+
+    font-weight:600;
+}
+
+/* ---------------- Paragraph ---------------- */
+
+p{
+
+    color:#495057 !important;
+
+    font-size:17px;
+
+    line-height:1.8;
+}
+
+/* ---------------- Links ---------------- */
+
+a{
+
+    color:#0077cc;
+
+    text-decoration:none;
+}
+
+a:hover{
+
+    color:#005fa3;
+
+    text-decoration:underline;
+}
+
+/* ---------------- Divider ---------------- */
+
+hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#d9e5f1;
+
+    margin:30px 0;
+}
+
+/* ---------------- Cards ---------------- */
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    border:1px solid #e4edf6;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.05);
+
+    margin-bottom:20px;
+
+    transition:.35s;
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.08);
+}
+
+/* ---------------- White Sections ---------------- */
+
+.section{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    border:1px solid #e5edf6;
+}
+
+/* ---------------- Caption ---------------- */
+
+.caption{
+
+    color:#6c757d;
+
+    font-size:14px;
+}
+
+/* ---------------- Lists ---------------- */
+
+ul{
+
+    line-height:1.8;
+}
+
+li{
+
+    margin-bottom:8px;
+}
+
+/* ---------------- Blockquote ---------------- */
+
+blockquote{
+
+    border-left:5px solid #0d6efd;
+
+    padding-left:15px;
+
+    color:#555;
+
+    font-style:italic;
+}
+
+/* ---------------- Tables ---------------- */
+
+table{
+
+    border-collapse:collapse;
+
+    width:100%;
+
+    border-radius:15px;
+
+    overflow:hidden;
+}
+
+th{
+
+    background:#0077cc;
+
+    color:white;
+
+    padding:12px;
+}
+
+td{
+
+    background:white;
+
+    padding:12px;
+
+    border-bottom:1px solid #edf2f7;
+}
+
+/* ==========================================================
+   Part 2 : Forms, Buttons, Inputs & Interactive Components
+========================================================== */
+
+/* ---------------- Buttons ---------------- */
+
+.stButton > button{
+
+    width:100%;
+
+    height:54px;
+
+    border:none !important;
+
+    border-radius:14px !important;
+
+    background:linear-gradient(
+        135deg,
+        #0077cc,
+        #009dff
+    ) !important;
+
+    color:white !important;
+
+    font-size:17px !important;
+
+    font-weight:600 !important;
+
+    transition:all .35s ease;
+
+    box-shadow:
+        0 6px 18px rgba(0,119,204,.25);
+}
+
+.stButton > button:hover{
+
+    background:linear-gradient(
+        135deg,
+        #005fa3,
+        #0077cc
+    ) !important;
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(0,119,204,.35);
+}
+
+.stButton > button:active{
+
+    transform:scale(.98);
+}
+
+.stButton > button span{
+
+    color:white !important;
+
+    font-weight:600 !important;
+}
+
+/* ---------------- Text Input ---------------- */
+
+.stTextInput input{
+
+    border-radius:14px !important;
+
+    border:2px solid #d6e8f8 !important;
+
+    background:white !important;
+
+    padding:12px !important;
+
+    font-size:16px !important;
+
+    transition:.3s;
+}
+
+.stTextInput input:focus{
+
+    border:2px solid #0077cc !important;
+
+    box-shadow:
+        0 0 10px rgba(0,119,204,.20);
+}
+
+/* ---------------- Text Area ---------------- */
+
+.stTextArea textarea{
+
+    border-radius:16px !important;
+
+    border:2px solid #d6e8f8 !important;
+
+    background:white !important;
+
+    font-size:16px !important;
+
+    padding:15px !important;
+
+    transition:.3s;
+}
+
+.stTextArea textarea:focus{
+
+    border:2px solid #0077cc !important;
+
+    box-shadow:
+        0 0 15px rgba(0,119,204,.20);
+}
+
+/* ---------------- Number Input ---------------- */
+
+.stNumberInput input{
+
+    border-radius:14px !important;
+
+    border:2px solid #d6e8f8 !important;
+}
+
+/* ---------------- Select Box ---------------- */
+
+.stSelectbox div[data-baseweb="select"]{
+
+    border-radius:14px !important;
+
+    border:2px solid #d6e8f8 !important;
+
+    background:white !important;
+
+    transition:.3s;
+}
+
+.stSelectbox div[data-baseweb="select"]:hover{
+
+    border-color:#0077cc !important;
+}
+
+/* ---------------- Multiselect ---------------- */
+
+.stMultiSelect div[data-baseweb="select"]{
+
+    border-radius:14px !important;
+
+    border:2px solid #d6e8f8 !important;
+
+    background:white !important;
+}
+
+/* ---------------- Slider ---------------- */
+
+.stSlider{
+
+    padding-top:10px;
+
+    padding-bottom:10px;
+}
+
+/* ---------------- Checkbox ---------------- */
+
+.stCheckbox{
+
+    font-size:16px;
+}
+
+/* ---------------- Radio ---------------- */
+
+.stRadio{
+
+    font-size:16px;
+}
+
+/* ---------------- Toggle ---------------- */
+
+.stToggle{
+
+    padding-top:5px;
+}
+
+/* ---------------- Date Input ---------------- */
+
+.stDateInput input{
+
+    border-radius:14px !important;
+
+    border:2px solid #d6e8f8 !important;
+}
+
+/* ---------------- Time Input ---------------- */
+
+.stTimeInput input{
+
+    border-radius:14px !important;
+
+    border:2px solid #d6e8f8 !important;
+}
+
+/* ---------------- File Uploader ---------------- */
+
+[data-testid="stFileUploader"]{
+
+    background:white;
+
+    border:2px dashed #4fa7ff;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    transition:.35s;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.04);
+}
+
+[data-testid="stFileUploader"]:hover{
+
+    border-color:#0077cc;
+
+    background:#f8fcff;
+
+    box-shadow:
+        0 12px 25px rgba(0,119,204,.08);
+}
+
+/* Upload Button */
+
+[data-testid="stFileUploader"] button{
+
+    background:#0077cc !important;
+
+    color:white !important;
+
+    border:none !important;
+
+    border-radius:12px !important;
+}
+
+/* ---------------- Forms ---------------- */
+
+form{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    border:1px solid #e5edf6;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.05);
+}
+
+/* ---------------- Labels ---------------- */
+
+label{
+
+    font-weight:600 !important;
+
+    color:#004080 !important;
+
+    margin-bottom:6px !important;
+}
+
+/* ---------------- Placeholder ---------------- */
+
+::placeholder{
+
+    color:#8aa4bd !important;
+}
+
+/* ---------------- Progress Bar ---------------- */
+
+.stProgress > div > div{
+
+    background:#0077cc;
+}
+
+/* ---------------- Spinner ---------------- */
+
+[data-testid="stSpinner"]{
+
+    color:#0077cc;
+}
+
+/* ---------------- Download Button ---------------- */
+
+.stDownloadButton > button{
+
+    background:#16a34a !important;
+
+    color:white !important;
+
+    border:none !important;
+
+    border-radius:14px !important;
+
+    height:52px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.stDownloadButton > button:hover{
+
+    background:#15803d !important;
+}
+
+/* ---------------- Code Blocks ---------------- */
+
+pre{
+
+    border-radius:14px;
+
+    background:#f4f8fc;
+
+    border:1px solid #dde8f2;
+
+    padding:15px;
+}
+
+code{
+
+    color:#0056b3;
+}
+
+/* ==========================================================
+   Part 3 : Alerts, Dashboard Cards, Chat & Results
+========================================================== */
+
+/* ---------------- Alerts ---------------- */
+
+div[data-testid="stAlert"]{
+    border-radius:18px !important;
+    border:none !important;
+    padding:18px !important;
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+    margin-bottom:18px;
+}
+
+.stSuccess{
+    background:#eafaf1 !important;
+    border-left:6px solid #22c55e !important;
+}
+
+.stWarning{
+    background:#fff9e6 !important;
+    border-left:6px solid #f59e0b !important;
+}
+
+.stError{
+    background:#fff0f0 !important;
+    border-left:6px solid #ef4444 !important;
+}
+
+.stInfo{
+    background:#eef7ff !important;
+    border-left:6px solid #0d6efd !important;
+}
+
+/* ---------------- Metrics ---------------- */
+
+[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:18px;
+
+    border:1px solid #e3edf7;
+
+    padding:22px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.06);
+
+    transition:.3s;
+}
+
+[data-testid="metric-container"]:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 14px 35px rgba(0,0,0,.10);
+}
+
+[data-testid="metric-container"] label{
+
+    color:#6c757d !important;
+
+    font-size:15px !important;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricValue"]{
+
+    color:#0056b3 !important;
+
+    font-weight:700 !important;
+
+    font-size:28px !important;
+}
+
+/* ---------------- Dashboard Panels ---------------- */
+
+.dashboard-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    border:1px solid #e5edf6;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.05);
+
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 16px 35px rgba(0,0,0,.08);
+}
+
+/* ---------------- AI Response Card ---------------- */
+
+.ai-response{
+
+    background:#ffffff;
+
+    border-left:6px solid #0077cc;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-top:20px;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.06);
+
+    line-height:1.9;
+}
+
+/* ---------------- Symptom Result ---------------- */
+
+.symptom-result{
+
+    background:#f8fcff;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    border:1px solid #dbeaf8;
+
+    margin-top:20px;
+}
+
+/* ---------------- Medical Disclaimer ---------------- */
+
+.disclaimer-box{
+
+    background:#fff8e6;
+
+    border-left:6px solid #f59e0b;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    margin-top:25px;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,.05);
+}
+
+.disclaimer-box h4{
+
+    color:#b45309;
+
+    margin-bottom:10px;
+}
+
+/* ---------------- Chat History ---------------- */
+
+.chat-user{
+
+    background:#e8f4ff;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    margin-bottom:12px;
+
+    border-left:5px solid #0d6efd;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.05);
+}
+
+.chat-ai{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+    border-left:5px solid #22c55e;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.05);
+}
+
+/* ---------------- Conversation Container ---------------- */
+
+.chat-container{
+
+    background:#f8fbff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    border:1px solid #e2edf7;
+}
+
+/* ---------------- Tabs ---------------- */
+
+button[data-baseweb="tab"]{
+
+    border-radius:12px 12px 0 0 !important;
+
+    font-weight:600 !important;
+
+    color:#0056b3 !important;
+
+    transition:.3s;
+}
+
+button[data-baseweb="tab"]:hover{
+
+    background:#eef6ff !important;
+}
+
+/* ---------------- Expanders ---------------- */
+
+details{
+
+    background:white;
+
+    border-radius:16px;
+
+    border:1px solid #e4edf6;
+
+    margin-top:15px;
+
+    margin-bottom:15px;
+
+    padding:12px;
+
+    transition:.3s;
+}
+
+details:hover{
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.05);
+}
+
+/* ---------------- Containers ---------------- */
+
+div[data-testid="stVerticalBlock"]{
+
+    gap:1rem;
+}
+
+/* ---------------- Progress ---------------- */
+
+.stProgress{
+
+    margin-top:15px;
+
+    margin-bottom:20px;
+}
+
+/* ---------------- Spinner ---------------- */
+
+[data-testid="stSpinner"]{
+
+    color:#0077cc;
+
+    font-weight:600;
+}
+
+/* ---------------- JSON Viewer ---------------- */
+
+[data-testid="stJson"]{
+
+    border-radius:16px;
+
+    border:1px solid #e5edf6;
+
+    padding:10px;
+
+    background:white;
+}
+
+/* ---------------- DataFrames ---------------- */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    border:1px solid #e3edf7;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.05);
+}
+
+/* ---------------- Horizontal Block ---------------- */
+
+div[data-testid="column"]{
+
+    padding:6px;
+}
+
+/* ---------------- Information Cards ---------------- */
+
+.info-card{
+
+    background:#eef7ff;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    border-left:5px solid #0077cc;
+
+    margin-bottom:18px;
+}
+
+/* ---------------- Warning Cards ---------------- */
+
+.warning-card{
+
+    background:#fff8e8;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    border-left:5px solid #f59e0b;
+
+    margin-bottom:18px;
+}
+
+/* ---------------- Success Cards ---------------- */
+
+.success-card{
+
+    background:#eefcf4;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    border-left:5px solid #22c55e;
+
+    margin-bottom:18px;
+}
+
+/* ==========================================================
+   Part 4 : Footer, Animations, Scrollbar & Responsive Design
+========================================================== */
+
+/* ---------------- Footer ---------------- */
+
+footer {
+    visibility: hidden;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+header {
+    background: transparent !important;
+}
+
+/* ---------------- Custom Footer ---------------- */
+
+.custom-footer {
+
+    text-align: center;
+
+    margin-top: 40px;
+
+    padding: 18px;
+
+    color: #6c757d;
+
+    font-size: 14px;
+
+    border-top: 1px solid #e5edf6;
+}
+
+/* ---------------- Animations ---------------- */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+}
+
+@keyframes slideIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(-20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+}
+
+@keyframes pulse {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.02);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+}
+
+/* Apply Animation */
+
+.main .block-container {
+
+    animation: fadeIn .6s ease;
+}
+
+.card,
+.dashboard-card,
+.ai-response,
+.chat-user,
+.chat-ai,
+.info-card,
+.warning-card,
+.success-card {
+
+    animation: fadeIn .5s ease;
+}
+
+/* ---------------- Hover Effects ---------------- */
+
+img:hover {
+
+    transform: scale(1.02);
+
+    transition: .35s;
+}
+
+button:hover {
+
+    transition: .3s;
+}
+
+/* ---------------- Scrollbar ---------------- */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+
+    background: #edf5fb;
+
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #8ec5ff;
+
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #5aa7f8;
+}
+
+/* ---------------- Tables ---------------- */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+th {
+
+    background: #0077cc;
+
+    color: white;
+
+    padding: 12px;
+
+    text-align: left;
+}
+
+td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid #edf2f7;
+}
+
+/* ---------------- Block Quotes ---------------- */
+
+blockquote {
+
+    background: #f8fbff;
+
+    border-left: 5px solid #0d6efd;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    color: #495057;
+}
+
+/* ---------------- Code Blocks ---------------- */
+
+pre {
+
+    background: #f4f8fc;
+
+    border: 1px solid #dce8f5;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    overflow-x: auto;
+}
+
+code {
+
+    color: #0056b3;
+
+    font-size: 15px;
+}
+
+/* ---------------- Badge ---------------- */
+
+.badge {
+
+    display: inline-block;
+
+    padding: 5px 12px;
+
+    border-radius: 30px;
+
+    background: #0077cc;
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width:1024px){
+
+.main .block-container{
+
+    padding-left:20px;
+
+    padding-right:20px;
+}
+
+h1{
+
+    font-size:34px !important;
+}
+
+h2{
+
+    font-size:28px !important;
+}
+
+}
+
+@media (max-width:768px){
+
+.main .block-container{
+
+    padding-left:15px;
+
+    padding-right:15px;
+}
+
+h1{
+
+    font-size:30px !important;
+}
+
+h2{
+
+    font-size:24px !important;
+}
+
+h3{
+
+    font-size:20px !important;
+}
+
+p{
+
+    font-size:15px;
+}
+
+.stButton>button{
+
+    height:48px;
+
+    font-size:15px !important;
+}
+
+}
+
+/* ---------------- Medical Icons ---------------- */
+
+.medical-icon{
+
+    font-size:32px;
+
+    color:#0077cc;
+
+    margin-bottom:10px;
+}
+
+/* ---------------- Dashboard Header ---------------- */
+
+.dashboard-header{
+
+    background:linear-gradient(
+        135deg,
+        #0077cc,
+        #4fa7ff
+    );
+
+    color:white;
+
+    padding:22px;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+        0 12px 30px rgba(0,119,204,.25);
+}
+
+.dashboard-header h1,
+.dashboard-header h2,
+.dashboard-header h3{
+
+    color:white !important;
+}
+
+/* ---------------- Loading Animation ---------------- */
+
+.loading-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.05);
+
+    animation:pulse 1.8s infinite;
+}
+
+/* ---------------- Floating Card ---------------- */
+
+.floating-card{
+
+    transition:.35s;
+}
+
+.floating-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.10);
+}
+
+/* ---------------- Medical Status ---------------- */
+
+.status-green{
+
+    color:#16a34a;
+
+    font-weight:600;
+}
+
+.status-yellow{
+
+    color:#d97706;
+
+    font-weight:600;
+}
+
+.status-red{
+
+    color:#dc2626;
+
+    font-weight:600;
+}
+
+/* ---------------- End ---------------- */

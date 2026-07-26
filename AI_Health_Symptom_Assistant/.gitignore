@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+
+*.pyc
+
+# Environment File
+.env
+
+# Logs
+logs/
+
+# Vector Database
+vectorstore/
+
+# Uploaded Files
+uploads/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
